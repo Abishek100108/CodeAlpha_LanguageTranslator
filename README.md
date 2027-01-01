@@ -2,8 +2,7 @@
 
 A multi-language translation web application built with **Python**, **Streamlit**, **`deep-translator`**, and **`gTTS`** as part of **Task 1 of the CodeAlpha AI Internship**.
 
-![App Screenshot](CodeAlpha%20language%20translation%20tool.png)
-
+![App Screenshot](App%20Screenshot.png)
 ## ✨ Features
 - **Dual-Engine Translation with Automatic Fallback:** Uses **Google Translate** as the primary engine and automatically falls back to **MyMemory** if a request fails or hits rate limits.
 - **Robust Locale Mapping:** Handles MyMemory's strict regional locale codes (e.g., `en-GB`, `ta-IN`) with normalized input sanitization to prevent unsupported-language errors.
